@@ -1,0 +1,2174 @@
+{
+ "_meta": {
+  "generator": "Claude у локальній сесії (текст сторінок)",
+  "prompt_version": 4,
+  "generated": "2026-12-24",
+  "text_sha256": "8dc06302846624cb14b4a7805e2fe7c7206c7f32cb1fb213cf85e63f0d7ba2db"
+ },
+ "pages": {
+  "1": {
+   "kind": "cover",
+   "title": "Англійська мова, 6 клас. Обкладинка",
+   "points": [
+    "Підручник написали Оксана та Крістіна Карпюк."
+   ]
+  },
+  "2": {
+   "kind": "intro",
+   "title": "Відомості про підручник",
+   "points": [
+    "Підручник вийшов у видавництві «Астон» 2023 року.",
+    "До книжки є аудіосупровід."
+   ]
+  },
+  "3": {
+   "kind": "image",
+   "title": "We are together",
+   "points": [
+    "Навчання наживо й онлайн об’єднує учнів."
+   ]
+  },
+  "4": {
+   "kind": "toc",
+   "title": "Contents: Vocabulary and Grammar",
+   "points": [
+    "У підручнику вісім розділів і вступна частина Starter.",
+    "Перелік неправильних дієслів — на сторінках 158–159."
+   ]
+  },
+  "5": {
+   "kind": "toc",
+   "title": "Contents: Skills",
+   "points": [
+    "У кожному розділі є читання, слухання, говоріння, письмо.",
+    "Учні пишуть блоги, електронні листи, запрошення."
+   ]
+  },
+  "6": {
+   "kind": "exercises",
+   "title": "Starter. English and Me",
+   "points": [
+    "Англійську можна вчити й поза класом: через пісні, фільми, інтернет."
+   ]
+  },
+  "7": {
+   "kind": "exercises",
+   "title": "Starter. Countries and Nationalities",
+   "points": [
+    "Italian — італієць, Polish — поляк, Spanish — іспанець.",
+    "French — француз, Chinese — китаєць, German — німець."
+   ]
+  },
+  "8": {
+   "kind": "intro",
+   "title": "Starter. New Characters",
+   "points": [
+    "Список неправильних дієслів можна знайти наприкінці книжки."
+   ]
+  },
+  "9": {
+   "kind": "intro",
+   "title": "Unit 1. Back to School",
+   "points": [
+    "Розділ присвячено школі, предметам і шкільним правилам.",
+    "У граматиці — модальні дієслова та теперішні часи."
+   ]
+  },
+  "10": {
+   "kind": "text",
+   "title": "Unit 1. Kids Online: ‘Have to’ Rap",
+   "points": [
+    "У пісні учень скаржиться на шкільні правила.",
+    "У багатьох школах учні носять форму.",
+    "У деяких школах можна вдягати що завгодно.",
+    "Під час уроків смартфон треба вимикати."
+   ],
+   "terms": [
+    {
+     "term": "You mustn’t",
+     "def": "тобі не можна"
+    }
+   ]
+  },
+  "11": {
+   "kind": "text",
+   "title": "Unit 1. Kids Online: Words",
+   "points": [
+    "Велосипед біля школи треба пристібати на стійці."
+   ],
+   "terms": [
+    {
+     "term": "bike rack",
+     "def": "стійка для велосипедів"
+    },
+    {
+     "term": "desperate",
+     "def": "відчайдушний, у розпачі"
+    },
+    {
+     "term": "to remind",
+     "def": "нагадувати"
+    },
+    {
+     "term": "to shout",
+     "def": "кричати"
+    },
+    {
+     "term": "to yawn",
+     "def": "позіхати"
+    }
+   ]
+  },
+  "12": {
+   "kind": "text",
+   "title": "Unit 1. Vocabulary: Subjects and Activities",
+   "points": [
+    "На уроках IT вивчають комп’ютери.",
+    "На History дізнаються про людей і події минулого.",
+    "Latin — давня мова Римської імперії.",
+    "На Chemistry вивчають хімічні елементи й роблять досліди."
+   ],
+   "terms": [
+    {
+     "term": "skill",
+     "def": "уміння, навичка"
+    },
+    {
+     "term": "choir",
+     "def": "хор"
+    },
+    {
+     "term": "1st Aid",
+     "def": "перша допомога"
+    }
+   ]
+  },
+  "13": {
+   "kind": "text",
+   "title": "Unit 1. Reading: Emma’s School Website",
+   "points": [
+    "Школа Емми називається Green Bush School.",
+    "Школа Емми розташована в Ліверпулі.",
+    "У школі вчиться 300 учнів, по 18 у класі.",
+    "Директор школи — містер Генрі Блек."
+   ],
+   "terms": [
+    {
+     "term": "headmaster",
+     "def": "директор школи"
+    },
+    {
+     "term": "staff",
+     "def": "працівники, колектив"
+    }
+   ]
+  },
+  "14": {
+   "kind": "text",
+   "title": "Unit 1. Reading: Emma and Stella",
+   "points": [
+    "Емма показує Стеллі сайт своєї школи.",
+    "Містер Берд викладає англійську і доволі суворий.",
+    "Улюблені предмети Емми — IT та Art.",
+    "Містер Джонс викладає IT і часто смішить учнів.",
+    "У школі Емми оцінки ставлять від A до E."
+   ]
+  },
+  "15": {
+   "kind": "text",
+   "title": "Unit 1. Grammar: must, have to, should",
+   "points": [
+    "Must і have to означають обов’язок або необхідність.",
+    "Mustn’t означає заборону.",
+    "Have to вживають, коли правило встановив хтось інший.",
+    "Should вживають, щоб дати пораду."
+   ],
+   "formulas": [
+    "You should take your umbrella with you."
+   ]
+  },
+  "16": {
+   "kind": "exercises",
+   "title": "Unit 1. Listening: School Subjects",
+   "points": [],
+   "terms": [
+    {
+     "term": "discovery",
+     "def": "відкриття"
+    },
+    {
+     "term": "event",
+     "def": "подія"
+    },
+    {
+     "term": "war",
+     "def": "війна"
+    },
+    {
+     "term": "to explain",
+     "def": "пояснювати"
+    }
+   ]
+  },
+  "17": {
+   "kind": "text",
+   "title": "Unit 1. Vocabulary: Learning English",
+   "points": [
+    "Не обов’язково перекладати кожне слово.",
+    "Забуте слово можна замінити схожим за значенням.",
+    "Вимову нових слів шукають у словнику.",
+    "Пісні англійською поліпшують вимову."
+   ],
+   "terms": [
+    {
+     "term": "to improve",
+     "def": "поліпшувати"
+    },
+    {
+     "term": "to develop",
+     "def": "розвивати"
+    },
+    {
+     "term": "difficulty",
+     "def": "складність"
+    },
+    {
+     "term": "instead of",
+     "def": "замість"
+    }
+   ]
+  },
+  "18": {
+   "kind": "text",
+   "title": "Unit 1. Grammar: Present Simple vs. Present Continuous",
+   "points": [
+    "Present Simple описує факти, звички, розпорядок дня.",
+    "Present Continuous описує дію, що відбувається зараз.",
+    "Дієслова want, need, love, like, hate, know не вживають у Continuous."
+   ],
+   "formulas": [
+    "I am practising English with my friends right now."
+   ]
+  },
+  "19": {
+   "kind": "text",
+   "title": "Unit 1. Speaking: Teachers",
+   "points": [
+    "Улюблена вчителька Анджели — міс Девіс, вона викладає географію.",
+    "Міс Девіс вимоглива, але справедлива й чесна.",
+    "Гаррі не любить містера Новака, бо той ніколи не жартує."
+   ],
+   "terms": [
+    {
+     "term": "sense of humour",
+     "def": "почуття гумору"
+    },
+    {
+     "term": "to punish",
+     "def": "карати"
+    },
+    {
+     "term": "pet student",
+     "def": "улюбленець учителя"
+    }
+   ]
+  },
+  "20": {
+   "kind": "text",
+   "title": "Unit 1. Writing: My School",
+   "points": [
+    "Дженні вважає, що без школи було б нудно.",
+    "Улюблена вчителька Дженні — міс Поллі, вона навчає історії.",
+    "Свою думку треба пояснювати за допомогою because."
+   ]
+  },
+  "21": {
+   "kind": "exercises",
+   "title": "Unit 1. Look Back: School Rules",
+   "points": [
+    "Notice to students — оголошення для учнів.",
+    "На велосипеді треба їздити в шоломі."
+   ]
+  },
+  "22": {
+   "kind": "exercises",
+   "title": "Unit 1. Look Back: Favourite Subjects",
+   "points": [
+    "Тед хоче стати пілотом, тому старанно вчить математику."
+   ]
+  },
+  "23": {
+   "kind": "exercises",
+   "title": "Unit 1. Look Back. Project: Dream School",
+   "points": [
+    "Ендрю більше любить досліди в батьковій лабораторії, ніж уроки."
+   ],
+   "terms": [
+    {
+     "term": "to waste",
+     "def": "марнувати"
+    },
+    {
+     "term": "to advertise",
+     "def": "рекламувати"
+    }
+   ]
+  },
+  "24": {
+   "kind": "exercises",
+   "title": "Unit 1. Self-Check",
+   "points": [
+    "У розділі навчилися давати поради й розповідати про школу."
+   ]
+  },
+  "25": {
+   "kind": "intro",
+   "title": "Unit 2. My Amazing Family!",
+   "points": [
+    "Розділ присвячено родині, зовнішності та характеру людей.",
+    "У граматиці — who, which, that і прислівники способу дії."
+   ]
+  },
+  "26": {
+   "kind": "text",
+   "title": "Unit 2. Kids Online: The Role of Family",
+   "points": [
+    "Родина досі дуже важлива в сучасному світі.",
+    "У різних народів різні сімейні традиції.",
+    "У деяких культурах домашню тварину вважають членом родини.",
+    "Родина — це місце любові й підтримки."
+   ],
+   "terms": [
+    {
+     "term": "relatives",
+     "def": "родичі"
+    },
+    {
+     "term": "stepfather",
+     "def": "вітчим"
+    },
+    {
+     "term": "support",
+     "def": "підтримка"
+    },
+    {
+     "term": "to have in common",
+     "def": "мати спільне"
+    }
+   ]
+  },
+  "27": {
+   "kind": "text",
+   "title": "Unit 2. Kids Online: Three Families",
+   "points": [
+    "У Хакіма з Малі три брати й чотири сестри.",
+    "Родина Хакіма завжди вечеряє разом.",
+    "Лінда зі США — єдина дитина в сім’ї.",
+    "Собаку Тобі Лінда вважає членом родини.",
+    "У родини Петра з України сімейний день — субота."
+   ]
+  },
+  "28": {
+   "kind": "text",
+   "title": "Unit 2. Vocabulary: Family Members",
+   "points": [
+    "Запитання What does she look like? стосується зовнішності.",
+    "Запитання What is she like? стосується характеру."
+   ],
+   "terms": [
+    {
+     "term": "niece",
+     "def": "племінниця"
+    },
+    {
+     "term": "nephew",
+     "def": "племінник"
+    },
+    {
+     "term": "granddaughter",
+     "def": "онучка"
+    },
+    {
+     "term": "cousin",
+     "def": "двоюрідний брат або сестра"
+    }
+   ]
+  },
+  "29": {
+   "kind": "text",
+   "title": "Unit 2. Reading: Mike’s Family",
+   "points": [
+    "У мами Майка блакитні очі й коротке світле волосся.",
+    "Молодший брат Майка Тед постійно ставить запитання."
+   ],
+   "terms": [
+    {
+     "term": "bald",
+     "def": "лисий"
+    },
+    {
+     "term": "plump",
+     "def": "повненький"
+    },
+    {
+     "term": "moustache",
+     "def": "вуса"
+    },
+    {
+     "term": "ponytail",
+     "def": "хвіст, зачіска"
+    },
+    {
+     "term": "bossy",
+     "def": "той, хто любить командувати"
+    },
+    {
+     "term": "selfish",
+     "def": "егоїстичний"
+    }
+   ]
+  },
+  "30": {
+   "kind": "text",
+   "title": "Unit 2. Reading: Mike’s Relatives",
+   "points": [
+    "Старша сестра Майка Сью часто командує.",
+    "Дідусь Едвард розмовляє десятьма мовами.",
+    "Дідуся прозвали Піратом Едом через його мандрівки.",
+    "Дядько Гаррі дуже веселий, а його дружина Лінда серйозна.",
+    "Двоюрідна сестра Емі носить коси й дуже сором’язлива."
+   ]
+  },
+  "31": {
+   "kind": "text",
+   "title": "Unit 2. Grammar: who, which, that",
+   "points": [
+    "Who вживають, коли йдеться про людей.",
+    "Which вживають, коли йдеться про речі та тварин.",
+    "That підходить і для людей, і для речей."
+   ],
+   "formulas": [
+    "This is the friend who loves me a lot."
+   ]
+  },
+  "32": {
+   "kind": "exercises",
+   "title": "Unit 2. Listening: Emma’s Family",
+   "points": [],
+   "terms": [
+    {
+     "term": "au-pair",
+     "def": "дівчина, яка живе в родині й доглядає дітей"
+    },
+    {
+     "term": "equipment",
+     "def": "обладнання"
+    },
+    {
+     "term": "architect",
+     "def": "архітектор"
+    }
+   ]
+  },
+  "33": {
+   "kind": "text",
+   "title": "Unit 2. Vocabulary: Who’s and Whose",
+   "points": [
+    "Who’s — скорочення від who is або who has.",
+    "Whose означає «чий, чия, чиє».",
+    "Kind, patient, brave — позитивні риси характеру.",
+    "Rude, lazy, selfish — негативні риси характеру."
+   ],
+   "formulas": [
+    "Whose hair is blonde?"
+   ]
+  },
+  "34": {
+   "kind": "text",
+   "title": "Unit 2. Grammar: Adverbs of Manner",
+   "points": [
+    "Прислівник способу дії утворюють за допомогою -ly.",
+    "Якщо прикметник закінчується на -y, воно змінюється на -i: happy — happily.",
+    "Прислівник від good — well.",
+    "Слово fast буває і прикметником, і прислівником."
+   ],
+   "formulas": [
+    "He is a good student. He studies well."
+   ]
+  },
+  "35": {
+   "kind": "text",
+   "title": "Unit 2. Speaking: Talking about Relatives",
+   "points": [
+    "Една відвідала дядька Джона в Йорку.",
+    "У дядька Джона є борода.",
+    "Двоюрідній сестрі Тома Моллі п’ять років.",
+    "Том не йде до кафе, бо в суботу в нього сімейний день."
+   ],
+   "terms": [
+    {
+     "term": "a pain in the neck",
+     "def": "набридлива людина"
+    }
+   ]
+  },
+  "36": {
+   "kind": "text",
+   "title": "Unit 2. Writing: My Family",
+   "points": [
+    "Нелл живе в Кембриджі, місті з відомим університетом.",
+    "У Нелл є брат і сестра.",
+    "Бабуся живе разом із родиною Нелл.",
+    "У листі про родину описують зовнішність і характер."
+   ]
+  },
+  "37": {
+   "kind": "exercises",
+   "title": "Unit 2. Look Back",
+   "points": [
+    "Слова polite і rude — протилежні за значенням."
+   ]
+  },
+  "38": {
+   "kind": "exercises",
+   "title": "Unit 2. Look Back",
+   "points": [
+    "Після дієслова cook вживають прислівник, а не прикметник."
+   ]
+  },
+  "39": {
+   "kind": "exercises",
+   "title": "Unit 2. Look Back. Project: Family Tree",
+   "points": [],
+   "terms": [
+    {
+     "term": "clue",
+     "def": "підказка"
+    },
+    {
+     "term": "relationship",
+     "def": "родинні зв’язки"
+    }
+   ]
+  },
+  "40": {
+   "kind": "exercises",
+   "title": "Unit 2. Self-Check",
+   "points": [
+    "У розділі навчилися описувати зовнішність і характер."
+   ]
+  },
+  "41": {
+   "kind": "intro",
+   "title": "Unit 3. What about Your Free Time?",
+   "points": [
+    "Розділ присвячено дозвіллю, друзям, інтересам.",
+    "У граматиці — Past Simple та форма на -ing."
+   ]
+  },
+  "42": {
+   "kind": "text",
+   "title": "Unit 3. Kids Online: The Internet",
+   "points": [
+    "Перебувати онлайн може бути небезпечно.",
+    "Емма проводить за комп’ютером щонайменше 2 години на день.",
+    "Інтернет допомагає Еммі робити домашні завдання.",
+    "В інтернеті не можна повідомляти особисту інформацію.",
+    "З онлайн-знайомими не можна зустрічатися наодинці."
+   ]
+  },
+  "43": {
+   "kind": "text",
+   "title": "Unit 3. Kids Online: Good or Bad?",
+   "points": [
+    "Деякі ігри вчать швидше думати.",
+    "Окремі вчителі використовують ігри на уроках.",
+    "Надмірна гра заважає дітям спілкуватися з друзями."
+   ],
+   "terms": [
+    {
+     "term": "to hang out",
+     "def": "проводити час разом"
+    },
+    {
+     "term": "to isolate",
+     "def": "ізолювати"
+    },
+    {
+     "term": "social network",
+     "def": "соціальна мережа"
+    },
+    {
+     "term": "viewer",
+     "def": "глядач"
+    }
+   ]
+  },
+  "44": {
+   "kind": "text",
+   "title": "Unit 3. Vocabulary: Personality",
+   "points": [],
+   "terms": [
+    {
+     "term": "trustworthy",
+     "def": "надійний, той, хто не видає таємниць"
+    },
+    {
+     "term": "outgoing",
+     "def": "товариський"
+    },
+    {
+     "term": "chatty",
+     "def": "балакучий"
+    },
+    {
+     "term": "careless",
+     "def": "недбалий, неуважний"
+    },
+    {
+     "term": "caring",
+     "def": "турботливий"
+    },
+    {
+     "term": "freckles",
+     "def": "веснянки"
+    }
+   ]
+  },
+  "45": {
+   "kind": "text",
+   "title": "Unit 3. Reading: All People Are Different",
+   "points": [
+    "Люди різняться зовнішністю, характером, захопленнями.",
+    "Енергійні люди люблять спорт і подорожі.",
+    "Спокійніші люди обирають читання або малювання.",
+    "Друзі мають спільні інтереси.",
+    "Проводити дозвілля з друзями часто веселіше, ніж самому."
+   ]
+  },
+  "46": {
+   "kind": "text",
+   "title": "Unit 3. Reading: Indefinite Pronouns",
+   "points": [
+    "Somebody і someone означають «хтось».",
+    "Nobody і no one означають «ніхто».",
+    "Everything означає «усе», а nothing — «нічого».",
+    "У пісні «Show Me Your Face» ідеться про друга з інтернету."
+   ],
+   "terms": [
+    {
+     "term": "behaviour",
+     "def": "поведінка"
+    },
+    {
+     "term": "friendship",
+     "def": "дружба"
+    }
+   ]
+  },
+  "47": {
+   "kind": "text",
+   "title": "Unit 3. Grammar: Past Simple",
+   "points": [
+    "Past Simple описує дії, що відбулися в минулому.",
+    "Заперечення утворюють за допомогою didn’t.",
+    "Слова yesterday, ago, last вказують на Past Simple.",
+    "Неправильні дієслова мають особливу форму: go — went, see — saw."
+   ],
+   "formulas": [
+    "I didn’t go to school last Monday."
+   ]
+  },
+  "48": {
+   "kind": "text",
+   "title": "Unit 3. Grammar: Past Simple Questions",
+   "points": [
+    "Запитання в Past Simple починають із did.",
+    "Після did дієслово стоїть у початковій формі.",
+    "Коротка відповідь — Yes, I did або No, I didn’t."
+   ],
+   "formulas": [
+    "Did you watch this film?"
+   ]
+  },
+  "49": {
+   "kind": "exercises",
+   "title": "Unit 3. Listening: Emma’s Friends",
+   "points": [
+    "Тара — подруга й однокласниця Емми."
+   ]
+  },
+  "50": {
+   "kind": "exercises",
+   "title": "Unit 3. Listening: Eve",
+   "points": [
+    "Ів народилася в Глазго, у Шотландії.",
+    "Золоту рибку Ів звати Немо."
+   ]
+  },
+  "51": {
+   "kind": "text",
+   "title": "Unit 3. Vocabulary: Likes and Dislikes",
+   "points": [
+    "Захоплення виражають словами enjoy, love, be crazy about.",
+    "Нелюбов виражають словами dislike, hate, can’t stand."
+   ],
+   "terms": [
+    {
+     "term": "to have a passion for",
+     "def": "дуже захоплюватися чимось"
+    },
+    {
+     "term": "rollerblading",
+     "def": "катання на роликах"
+    },
+    {
+     "term": "mountain climbing",
+     "def": "альпінізм"
+    }
+   ]
+  },
+  "52": {
+   "kind": "text",
+   "title": "Unit 3. Grammar: The -ing Form",
+   "points": [
+    "Після enjoy та can’t stand вживають дієслово з -ing.",
+    "Форма на -ing називає захоплення.",
+    "З go теж вживають -ing: go swimming, go fishing."
+   ],
+   "formulas": [
+    "My hobby is collecting stamps."
+   ]
+  },
+  "53": {
+   "kind": "text",
+   "title": "Unit 3. Speaking: Making Invitations",
+   "points": [
+    "Ів запрошує Люка до Activity Centre.",
+    "Друзі Ів — Тара й Лі.",
+    "Люк не любить знайомитися з новими людьми.",
+    "Запрошення починають словами Would you like to…?",
+    "Пропозицію починають словом Let’s."
+   ]
+  },
+  "54": {
+   "kind": "exercises",
+   "title": "Unit 3. Writing: Party Invitation",
+   "points": [
+    "У запрошенні вказують дату, час, місце."
+   ]
+  },
+  "55": {
+   "kind": "exercises",
+   "title": "Unit 3. Look Back",
+   "points": [
+    "Форми bought, thought, caught, brought читаються подібно."
+   ]
+  },
+  "56": {
+   "kind": "exercises",
+   "title": "Unit 3. Look Back: Friendship Quiz",
+   "points": [],
+   "terms": [
+    {
+     "term": "jealous",
+     "def": "ревнивий, заздрісний"
+    },
+    {
+     "term": "to cheat",
+     "def": "списувати, обманювати"
+    }
+   ]
+  },
+  "57": {
+   "kind": "exercises",
+   "title": "Unit 3. Look Back. Project: Famous Person",
+   "points": [
+    "Тарас Тополя — співак гурту «Антитіла» з Києва."
+   ]
+  },
+  "58": {
+   "kind": "exercises",
+   "title": "Unit 3. Self-Check",
+   "points": [
+    "У розділі навчилися розповідати про дозвілля й запрошувати друзів."
+   ]
+  },
+  "59": {
+   "kind": "intro",
+   "title": "Unit 4. Let’s Go Shopping!",
+   "points": [
+    "Розділ присвячено магазинам, товарам, цінам.",
+    "У граматиці — Present Simple Passive і ступені порівняння."
+   ]
+  },
+  "60": {
+   "kind": "text",
+   "title": "Unit 4. Kids Online: Westfield",
+   "points": [
+    "У торговому центрі всі магазини в одному місці.",
+    "Westfield розташований у Західному Лондоні.",
+    "У Westfield понад 200 магазинів.",
+    "У Westfield є кінотеатр VUE та боулінг.",
+    "Поїсти у Westfield можна приблизно у 100 закладах."
+   ]
+  },
+  "61": {
+   "kind": "text",
+   "title": "Unit 4. Kids Online: Comments",
+   "points": [
+    "Аліна з Полтави любить відомі бренди.",
+    "Асахі з Токіо радіє, що в торговому центрі є суші."
+   ],
+   "terms": [
+    {
+     "term": "mall",
+     "def": "торговий центр"
+    },
+    {
+     "term": "entertainment",
+     "def": "розвага"
+    },
+    {
+     "term": "necessity",
+     "def": "необхідність"
+    },
+    {
+     "term": "huge",
+     "def": "величезний"
+    },
+    {
+     "term": "to offer",
+     "def": "пропонувати"
+    }
+   ]
+  },
+  "62": {
+   "kind": "text",
+   "title": "Unit 4. Vocabulary: Shopping",
+   "points": [],
+   "terms": [
+    {
+     "term": "cashier",
+     "def": "касир"
+    },
+    {
+     "term": "customer",
+     "def": "покупець"
+    },
+    {
+     "term": "price",
+     "def": "ціна"
+    },
+    {
+     "term": "trolley",
+     "def": "візок у супермаркеті"
+    },
+    {
+     "term": "fishmonger’s",
+     "def": "рибний магазин"
+    },
+    {
+     "term": "dairy",
+     "def": "молочний магазин"
+    },
+    {
+     "term": "expensive",
+     "def": "дорогий"
+    }
+   ]
+  },
+  "63": {
+   "kind": "text",
+   "title": "Unit 4. Reading: Ways of Shopping",
+   "points": [
+    "Раніше люди купували їжу й одяг на ринках.",
+    "М’ясо продають у butcher’s, а хліб — у bakery.",
+    "Овочі й фрукти продають у greengrocer’s.",
+    "У супермаркеті можна купити все відразу.",
+    "Tesco — мережа дешевших супермаркетів."
+   ],
+   "terms": [
+    {
+     "term": "goods",
+     "def": "товари"
+    },
+    {
+     "term": "variety",
+     "def": "розмаїття"
+    }
+   ]
+  },
+  "64": {
+   "kind": "text",
+   "title": "Unit 4. Reading: Online Shopping",
+   "points": [
+    "Онлайн-покупки заощаджують час.",
+    "В інтернет-магазині не можна приміряти одяг.",
+    "У справжньому магазині є примірочні.",
+    "Once означає «один раз», twice — «двічі»."
+   ],
+   "terms": [
+    {
+     "term": "to try on",
+     "def": "приміряти"
+    },
+    {
+     "term": "to make sure",
+     "def": "переконатися"
+    }
+   ],
+   "formulas": [
+    "three times a week"
+   ]
+  },
+  "65": {
+   "kind": "text",
+   "title": "Unit 4. Grammar: Present Simple Passive",
+   "points": [
+    "Пасивний стан вживають, коли дія важливіша за виконавця.",
+    "Present Simple Passive — це be і третя форма дієслова.",
+    "Виконавця дії вводять словом by."
+   ],
+   "formulas": [
+    "Make-up is worn by models."
+   ]
+  },
+  "66": {
+   "kind": "exercises",
+   "title": "Unit 4. Listening: Buying Jeans",
+   "points": [],
+   "terms": [
+    {
+     "term": "receipt",
+     "def": "чек"
+    },
+    {
+     "term": "discount",
+     "def": "знижка"
+    },
+    {
+     "term": "change",
+     "def": "решта"
+    },
+    {
+     "term": "to pay in cash",
+     "def": "платити готівкою"
+    },
+    {
+     "term": "to fit",
+     "def": "пасувати за розміром"
+    }
+   ]
+  },
+  "67": {
+   "kind": "text",
+   "title": "Unit 4. Vocabulary: Sizes and Prices",
+   "points": [
+    "XS — дуже малий розмір, XL — дуже великий.",
+    "S — малий розмір, M — середній, L — великий.",
+    "£5.70 читають five pounds and seventy pence."
+   ],
+   "terms": [
+    {
+     "term": "boutique",
+     "def": "магазин модного одягу"
+    }
+   ]
+  },
+  "68": {
+   "kind": "text",
+   "title": "Unit 4. Grammar: Comparatives",
+   "points": [
+    "До коротких прикметників додають -er і -est.",
+    "Перед довгими прикметниками ставлять more або the most.",
+    "Слово good має форми better, the best.",
+    "Слово bad має форми worse, the worst.",
+    "One та ones замінюють названий раніше предмет.",
+    "Too означає «занадто», а enough — «достатньо»."
+   ],
+   "formulas": [
+    "This shirt is not big enough for me."
+   ]
+  },
+  "69": {
+   "kind": "text",
+   "title": "Unit 4. Speaking: In a Clothes Shop",
+   "points": [
+    "Ешлі з татом вибирають блузку.",
+    "Перша блузка здалася татові закороткою.",
+    "Блузка коштує 12 фунтів.",
+    "Тато платить кредитною карткою."
+   ],
+   "formulas": [
+    "Where are the fitting rooms, please?"
+   ]
+  },
+  "70": {
+   "kind": "text",
+   "title": "Unit 4. Writing: A Blog about a Mall",
+   "points": [
+    "Сью пише про торговий центр Westquay.",
+    "Westquay розташований у Саутгемптоні.",
+    "Новий модний товар привозять кожні 3–4 тижні.",
+    "У Westquay є боулінг, каток, кінотеатр."
+   ]
+  },
+  "71": {
+   "kind": "exercises",
+   "title": "Unit 4. Look Back",
+   "points": [
+    "По м’ясо йдуть до butcher’s, а по рибу — до fishmonger’s."
+   ]
+  },
+  "72": {
+   "kind": "exercises",
+   "title": "Unit 4. Look Back",
+   "points": [
+    "Якщо річ замала, кажуть I need a bigger size."
+   ]
+  },
+  "73": {
+   "kind": "exercises",
+   "title": "Unit 4. Look Back. Project: Mall of My Dreams",
+   "points": [
+    "На плакаті показують магазини, кафе, розваги."
+   ]
+  },
+  "74": {
+   "kind": "exercises",
+   "title": "Unit 4. Self-Check",
+   "points": [
+    "У розділі навчилися говорити з продавцем і порівнювати ціни."
+   ]
+  },
+  "75": {
+   "kind": "intro",
+   "title": "Unit 5. Are You a Vegetarian?",
+   "points": [
+    "Розділ присвячено їжі, кухонному приладдю, гарним манерам.",
+    "У граматиці — способи говорити про майбутнє."
+   ]
+  },
+  "76": {
+   "kind": "text",
+   "title": "Unit 5. Kids Online: Eating Habits in England",
+   "points": [
+    "Кухня — це не лише страви, а й звички харчування.",
+    "Англійці за столом сидять рівно.",
+    "М’ясо, рибу й овочі в Англії їдять виделкою та ножем."
+   ],
+   "terms": [
+    {
+     "term": "eating habit",
+     "def": "звичка харчування"
+    },
+    {
+     "term": "light food",
+     "def": "легка їжа"
+    },
+    {
+     "term": "vegetarian",
+     "def": "вегетаріанець"
+    },
+    {
+     "term": "napkin",
+     "def": "серветка"
+    }
+   ]
+  },
+  "77": {
+   "kind": "text",
+   "title": "Unit 5. Kids Online: India, Poland, China",
+   "points": [
+    "В Індії зазвичай їдять руками, лише правою.",
+    "В Індії багато вегетаріанців через релігію.",
+    "У Польщі три основні прийоми їжі, а ланчу немає.",
+    "У Китаї їдять паличками.",
+    "Рис у Китаї подають окремо у великих мисках."
+   ]
+  },
+  "78": {
+   "kind": "text",
+   "title": "Unit 5. Vocabulary: Food and Manners",
+   "points": [
+    "Чавкати з відкритим ротом — погана манера.",
+    "Мити руки перед їжею — гарна манера."
+   ],
+   "terms": [
+    {
+     "term": "to bake",
+     "def": "пекти"
+    },
+    {
+     "term": "to boil",
+     "def": "варити"
+    },
+    {
+     "term": "to fry",
+     "def": "смажити"
+    },
+    {
+     "term": "salmon",
+     "def": "лосось"
+    },
+    {
+     "term": "prawns",
+     "def": "креветки"
+    },
+    {
+     "term": "turkey",
+     "def": "індичка"
+    }
+   ]
+  },
+  "79": {
+   "kind": "text",
+   "title": "Unit 5. Reading: Food for Health",
+   "points": [
+    "Є чотири групи продуктів, усі потрібні щодня.",
+    "Овочі та фрукти їдять чотири або більше разів на день.",
+    "До групи м’яса належать риба, яйця, горіхи, боби.",
+    "Молоко зміцнює зуби й кістки."
+   ],
+   "terms": [
+    {
+     "term": "dairy products",
+     "def": "молочні продукти"
+    },
+    {
+     "term": "to digest",
+     "def": "перетравлювати"
+    }
+   ]
+  },
+  "80": {
+   "kind": "text",
+   "title": "Unit 5. Reading: Good Diet",
+   "points": [
+    "Хліб і крупи виготовляють із зерна.",
+    "Зерно дає енергію.",
+    "Для перекусу теж треба обирати здорову їжу.",
+    "Повільна їжа краще перетравлюється."
+   ],
+   "terms": [
+    {
+     "term": "grain",
+     "def": "зерно"
+    },
+    {
+     "term": "diet",
+     "def": "харчування, раціон"
+    }
+   ]
+  },
+  "81": {
+   "kind": "text",
+   "title": "Unit 5. Grammar: all, both, a few, a lot of",
+   "points": [
+    "All і a lot of вживають із будь-якими іменниками.",
+    "Both і a few вживають лише зі злічуваними іменниками.",
+    "Some вживають у ствердженнях, any — у запитаннях і запереченнях."
+   ],
+   "formulas": [
+    "There are a few carrots on the table."
+   ]
+  },
+  "82": {
+   "kind": "exercises",
+   "title": "Unit 5. Listening: Cooking Together",
+   "points": [],
+   "terms": [
+    {
+     "term": "lamb",
+     "def": "ягнятина"
+    },
+    {
+     "term": "to peel",
+     "def": "чистити, знімати шкірку"
+    },
+    {
+     "term": "to lay the table",
+     "def": "накривати на стіл"
+    },
+    {
+     "term": "home-made",
+     "def": "домашній"
+    }
+   ]
+  },
+  "83": {
+   "kind": "text",
+   "title": "Unit 5. Vocabulary: Kitchen Utensils",
+   "points": [],
+   "terms": [
+    {
+     "term": "saucepan",
+     "def": "каструля"
+    },
+    {
+     "term": "frying pan",
+     "def": "сковорідка"
+    },
+    {
+     "term": "grater",
+     "def": "тертка"
+    },
+    {
+     "term": "whisk",
+     "def": "вінчик"
+    },
+    {
+     "term": "oven glove",
+     "def": "кухонна рукавиця"
+    },
+    {
+     "term": "kettle",
+     "def": "чайник"
+    },
+    {
+     "term": "chopping board",
+     "def": "обробна дошка"
+    }
+   ]
+  },
+  "84": {
+   "kind": "text",
+   "title": "Unit 5. Grammar: Ways to Express Future",
+   "points": [
+    "Future Simple вживають для рішень, ухвалених щойно.",
+    "Be going to вживають для намірів і передбачень за фактами.",
+    "Present Continuous вживають для домовленостей на майбутнє."
+   ],
+   "formulas": [
+    "Don’t worry, I will cut the cucumbers."
+   ]
+  },
+  "85": {
+   "kind": "text",
+   "title": "Unit 5. Speaking: Making Biscuits",
+   "points": [
+    "Для печива беруть пшеничне й рисове борошно, цукор, масло.",
+    "Яєць у цьому рецепті немає.",
+    "Печиво печуть 15–20 хвилин."
+   ],
+   "terms": [
+    {
+     "term": "flour",
+     "def": "борошно"
+    },
+    {
+     "term": "pastry",
+     "def": "тісто"
+    },
+    {
+     "term": "to mop",
+     "def": "мити підлогу шваброю"
+    }
+   ]
+  },
+  "86": {
+   "kind": "text",
+   "title": "Unit 5. Writing: My Eating Habits",
+   "points": [
+    "Вегетаріанець не їсть м’яса та риби.",
+    "Спортсменам важливо добре харчуватися.",
+    "У дописі про харчування пишуть, що, як і коли людина їсть."
+   ]
+  },
+  "87": {
+   "kind": "exercises",
+   "title": "Unit 5. Look Back",
+   "points": [
+    "Воду кип’ятять у чайнику (kettle), а їжу смажать на pan."
+   ]
+  },
+  "88": {
+   "kind": "exercises",
+   "title": "Unit 5. Look Back",
+   "points": [
+    "Рецепт складається з назви, складників, приладдя й дій."
+   ]
+  },
+  "89": {
+   "kind": "exercises",
+   "title": "Unit 5. Look Back. Project: Class Picnic",
+   "points": [
+    "Артикль a не вживають із незлічуваними іменниками."
+   ]
+  },
+  "90": {
+   "kind": "exercises",
+   "title": "Unit 5. Self-Check",
+   "points": [
+    "У розділі навчилися говорити про їжу, кухню, гарні манери."
+   ]
+  },
+  "91": {
+   "kind": "intro",
+   "title": "Unit 6. Bigger! Stronger! Faster!",
+   "points": [
+    "Розділ присвячено видам спорту та спортивному знаряддю.",
+    "У граматиці — Past Continuous."
+   ]
+  },
+  "92": {
+   "kind": "text",
+   "title": "Unit 6. Kids Online: Sport",
+   "points": [
+    "Спорт допомагає залишатися здоровим.",
+    "Гольф і крикет — частина культури Великої Британії.",
+    "У Канаді люблять хокей на льоду та керлінг.",
+    "Нині дедалі менше людей займаються спортом."
+   ],
+   "terms": [
+    {
+     "term": "coach",
+     "def": "тренер"
+    },
+    {
+     "term": "failure",
+     "def": "поразка, невдача"
+    },
+    {
+     "term": "to afford",
+     "def": "дозволити собі, мати кошти"
+    }
+   ]
+  },
+  "93": {
+   "kind": "text",
+   "title": "Unit 6. Kids Online: Why People Don’t Do Sport",
+   "points": [
+    "Емі вважає, що люди стали лінивими через технології.",
+    "Луї пише, що багато хто боїться поразки.",
+    "Джунта згадує про брак грошей і часу.",
+    "Олег пише, що люди бояться травм."
+   ],
+   "terms": [
+    {
+     "term": "competitive",
+     "def": "той, хто любить змагатися"
+    }
+   ]
+  },
+  "94": {
+   "kind": "text",
+   "title": "Unit 6. Kids Online: Solutions",
+   "points": [
+    "Пасивний спосіб життя шкодить здоров’ю.",
+    "Йога та аеробіка не пов’язані зі змаганнями.",
+    "Шолом і рукавички захищають від травм.",
+    "Робити вправи вдома можна безкоштовно."
+   ]
+  },
+  "95": {
+   "kind": "text",
+   "title": "Unit 6. Vocabulary: go, play, do",
+   "points": [
+    "Go вживають із видами спорту на -ing: go swimming.",
+    "Play вживають з іграми з м’ячем: play basketball.",
+    "Do вживають з індивідуальними видами спорту: do athletics."
+   ],
+   "terms": [
+    {
+     "term": "fencing",
+     "def": "фехтування"
+    },
+    {
+     "term": "long jump",
+     "def": "стрибки в довжину"
+    },
+    {
+     "term": "high jump",
+     "def": "стрибки у висоту"
+    }
+   ]
+  },
+  "96": {
+   "kind": "text",
+   "title": "Unit 6. Reading: Ball Games",
+   "points": [
+    "У баскетбол грають дві команди по п’ять гравців.",
+    "Баскетболіст має весь час вести м’яч.",
+    "У волейболі дві команди по шість гравців.",
+    "М’яч у волейболі не можна ловити або тримати.",
+    "У футболі торкатися м’яча руками може лише воротар."
+   ],
+   "terms": [
+    {
+     "term": "to bounce",
+     "def": "підкидати, бити м’ячем об землю"
+    },
+    {
+     "term": "to kick",
+     "def": "бити ногою"
+    },
+    {
+     "term": "goal",
+     "def": "гол, ворота"
+    }
+   ]
+  },
+  "97": {
+   "kind": "exercises",
+   "title": "Unit 6. Reading: Ball Games",
+   "points": [
+    "Спортсменові потрібні сила, терпіння та бажання перемогти."
+   ]
+  },
+  "98": {
+   "kind": "text",
+   "title": "Unit 6. Grammar: Past Continuous",
+   "points": [
+    "Past Continuous описує дію, що тривала в певний час у минулому.",
+    "Past Continuous утворюють за допомогою was або were та -ing.",
+    "Was вживають з I, he, she, it.",
+    "Were вживають з you, we, they."
+   ],
+   "formulas": [
+    "I was playing tennis from 2 to 4 pm."
+   ]
+  },
+  "99": {
+   "kind": "exercises",
+   "title": "Unit 6. Grammar: Past Continuous Questions",
+   "points": [
+    "Коротка відповідь у Past Continuous — Yes, I was або No, I wasn’t."
+   ]
+  },
+  "100": {
+   "kind": "exercises",
+   "title": "Unit 6. Listening: The Olympic Games",
+   "points": [],
+   "terms": [
+    {
+     "term": "to be held",
+     "def": "відбуватися, проводитися"
+    },
+    {
+     "term": "race",
+     "def": "перегони"
+    },
+    {
+     "term": "athletics",
+     "def": "легка атлетика"
+    },
+    {
+     "term": "bronze",
+     "def": "бронза"
+    }
+   ]
+  },
+  "101": {
+   "kind": "exercises",
+   "title": "Unit 6. Vocabulary: Sports Equipment",
+   "points": [
+    "Для вітрильного спорту потрібні човен і весла (oars)."
+   ]
+  },
+  "102": {
+   "kind": "text",
+   "title": "Unit 6. Grammar: Past Simple vs. Past Continuous",
+   "points": [
+    "Past Simple описує завершену дію в минулому.",
+    "Past Continuous описує тривалу дію в минулому.",
+    "Коротка дія в Past Simple перериває тривалу дію в Past Continuous."
+   ],
+   "formulas": [
+    "Helen was jogging when Ben called."
+   ]
+  },
+  "103": {
+   "kind": "exercises",
+   "title": "Unit 6. Speaking: Sports Items",
+   "points": [
+    "Прислів’я A sound mind in a sound body означає «У здоровому тілі здоровий дух»."
+   ]
+  },
+  "104": {
+   "kind": "text",
+   "title": "Unit 6. Writing: Sport in My Life",
+   "points": [
+    "Емма ходить до спортзалу двічі на тиждень.",
+    "Емма тренується з подругою Тарою.",
+    "На вихідних Емма грає у волейбол.",
+    "Щодня Емма проходить пішки 30–40 хвилин."
+   ]
+  },
+  "105": {
+   "kind": "exercises",
+   "title": "Unit 6. Look Back",
+   "points": [],
+   "terms": [
+    {
+     "term": "medal",
+     "def": "медаль"
+    },
+    {
+     "term": "to gain weight",
+     "def": "набирати вагу"
+    }
+   ]
+  },
+  "106": {
+   "kind": "exercises",
+   "title": "Unit 6. Look Back",
+   "points": [
+    "Від дієслова swim утворюють іменник swimmer."
+   ]
+  },
+  "107": {
+   "kind": "exercises",
+   "title": "Unit 6. Look Back. Project: Sport in Ukraine",
+   "points": [
+    "На плакаті розповідають про популярні види спорту в Україні."
+   ]
+  },
+  "108": {
+   "kind": "exercises",
+   "title": "Unit 6. Self-Check",
+   "points": [
+    "У розділі навчилися описувати спортивну гру."
+   ]
+  },
+  "109": {
+   "kind": "intro",
+   "title": "Unit 7. Have You Been to the Capital?",
+   "points": [
+    "Розділ присвячено столицям і визначним місцям.",
+    "У граматиці — Past Simple Passive та Present Perfect."
+   ]
+  },
+  "110": {
+   "kind": "text",
+   "title": "Unit 7. Kids Online: Cairo and New Delhi",
+   "points": [
+    "Каїр — столиця Єгипту.",
+    "Каїр стоїть на Нілі.",
+    "Нью-Делі — столиця Індії.",
+    "Багато будівель Нью-Делі спроєктував Едвін Лаченс.",
+    "Ворота Індії збудували в 1931 році."
+   ]
+  },
+  "111": {
+   "kind": "text",
+   "title": "Unit 7. Kids Online: Edinburgh and Mexico City",
+   "points": [
+    "Единбург — столиця Шотландії.",
+    "Единбурзький замок стоїть на скелі.",
+    "Королівська Миля сполучає замок і палац Голіруд.",
+    "Мехіко — одне з найбільших міст світу.",
+    "У Мехіко живе понад 20 мільйонів людей."
+   ],
+   "terms": [
+    {
+     "term": "royal",
+     "def": "королівський"
+    },
+    {
+     "term": "fascinating",
+     "def": "захопливий"
+    },
+    {
+     "term": "to inspire",
+     "def": "надихати"
+    }
+   ]
+  },
+  "112": {
+   "kind": "text",
+   "title": "Unit 7. Vocabulary: Places of Interest",
+   "points": [
+    "Керівника уряду називають Prime Minister.",
+    "Парламент України — Верховна Рада, а США — Конгрес."
+   ],
+   "terms": [
+    {
+     "term": "government",
+     "def": "уряд"
+    },
+    {
+     "term": "parliament",
+     "def": "парламент"
+    },
+    {
+     "term": "landmark",
+     "def": "визначна пам’ятка"
+    },
+    {
+     "term": "column",
+     "def": "колона"
+    },
+    {
+     "term": "entrance",
+     "def": "вхід"
+    }
+   ]
+  },
+  "113": {
+   "kind": "text",
+   "title": "Unit 7. Reading: The Sights of London",
+   "points": [
+    "«Огірок» (The Gherkin) спроєктував Норман Фостер.",
+    "Міст Міленіум перекинуто через Темзу.",
+    "Через міст Міленіум ходять лише пішки.",
+    "Міст Міленіум прозвали хитким.",
+    "У будівлі парламенту ухвалюють закони.",
+    "Біг-Бен — це дзвін у вежі з годинником."
+   ],
+   "terms": [
+    {
+     "term": "skyscraper",
+     "def": "хмарочос"
+    },
+    {
+     "term": "elections",
+     "def": "вибори"
+    },
+    {
+     "term": "to destroy",
+     "def": "руйнувати"
+    }
+   ]
+  },
+  "114": {
+   "kind": "exercises",
+   "title": "Unit 7. Reading: The Sights of London",
+   "points": [
+    "Членів парламенту в Англії позначають літерами MP."
+   ]
+  },
+  "115": {
+   "kind": "text",
+   "title": "Unit 7. Reading: The Sights of Kyiv",
+   "points": [
+    "Золоті ворота були головним входом до Києва.",
+    "Золоті ворота збудували в XI столітті.",
+    "Софійський собор відомий фресками та золотими банями.",
+    "Будинок із химерами спроєктував Владислав Городецький.",
+    "На Майдані Незалежності стоїть монумент на високій колоні."
+   ]
+  },
+  "116": {
+   "kind": "text",
+   "title": "Unit 7. Grammar: Past Simple Passive",
+   "points": [
+    "Past Simple Passive — це was або were і третя форма дієслова.",
+    "Was вживають з одниною, were — з множиною.",
+    "У запитанні was або were ставлять на початок."
+   ],
+   "formulas": [
+    "The bridge was opened in 2000."
+   ]
+  },
+  "117": {
+   "kind": "exercises",
+   "title": "Unit 7. Listening: London’s Landmarks",
+   "points": [],
+   "terms": [
+    {
+     "term": "Crown Jewels",
+     "def": "королівські коштовності"
+    },
+    {
+     "term": "prison",
+     "def": "в’язниця"
+    },
+    {
+     "term": "tomb",
+     "def": "гробниця"
+    },
+    {
+     "term": "to bury",
+     "def": "ховати, поховати"
+    },
+    {
+     "term": "masterpiece",
+     "def": "шедевр"
+    }
+   ]
+  },
+  "118": {
+   "kind": "text",
+   "title": "Unit 7. Vocabulary: Directions",
+   "points": [
+    "Go straight ahead означає «ідіть прямо».",
+    "Turn to the right означає «поверніть праворуч».",
+    "Запитання до незнайомця починають словами Excuse me."
+   ],
+   "terms": [
+    {
+     "term": "opposite",
+     "def": "навпроти"
+    },
+    {
+     "term": "next to",
+     "def": "поруч із"
+    },
+    {
+     "term": "behind",
+     "def": "позаду"
+    },
+    {
+     "term": "towards",
+     "def": "у напрямку до"
+    },
+    {
+     "term": "on the corner of",
+     "def": "на розі"
+    }
+   ]
+  },
+  "119": {
+   "kind": "text",
+   "title": "Unit 7. Grammar: Present Perfect",
+   "points": [
+    "Present Perfect — це have або has і третя форма дієслова.",
+    "Слова yet, already, never, ever вказують на Present Perfect.",
+    "Yet вживають у запитаннях і запереченнях.",
+    "Джон Гіллмер з Канзасу подорожує Європою."
+   ],
+   "formulas": [
+    "He’s already been to seven countries."
+   ]
+  },
+  "120": {
+   "kind": "text",
+   "title": "Unit 7. Speaking: The Air and Space Museum",
+   "points": [
+    "Емма з татом і Дженні гуляють Вашингтоном.",
+    "Музей розташований навпроти Національної галереї мистецтв.",
+    "Коли родина дійшла до музею, він був зачинений.",
+    "Дорогу питають так: Could you tell me the way to…?"
+   ]
+  },
+  "121": {
+   "kind": "exercises",
+   "title": "Unit 7. Writing: Leaflets",
+   "points": [
+    "У музеї мадам Тюссо показують воскові фігури відомих людей."
+   ]
+  },
+  "122": {
+   "kind": "exercises",
+   "title": "Unit 7. Look Back",
+   "points": [],
+   "terms": [
+    {
+     "term": "leaflet",
+     "def": "рекламна листівка"
+    },
+    {
+     "term": "sightseeing tour",
+     "def": "оглядова екскурсія"
+    }
+   ]
+  },
+  "123": {
+   "kind": "exercises",
+   "title": "Unit 7. Look Back: A Tour around Kyiv",
+   "points": [
+    "У Києві туристам радять відвідати Києво-Печерську лавру."
+   ]
+  },
+  "124": {
+   "kind": "exercises",
+   "title": "Unit 7. Look Back: London",
+   "points": [
+    "Вестмінстерське абатство заснували в XI столітті.",
+    "Колона Нельсона стоїть на Трафальгарській площі."
+   ]
+  },
+  "125": {
+   "kind": "exercises",
+   "title": "Unit 7. Look Back: Quiz and Blog",
+   "points": [
+    "У блозі про столицю розміщують фото й короткі описи."
+   ]
+  },
+  "126": {
+   "kind": "exercises",
+   "title": "Unit 7. Self-Check",
+   "points": [
+    "У розділі навчилися питати дорогу й розповідати про столицю."
+   ]
+  },
+  "127": {
+   "kind": "intro",
+   "title": "Unit 8. Where to Go?",
+   "points": [
+    "Розділ присвячено подорожам і відпочинку.",
+    "У граматиці повторюють усі вивчені часи."
+   ]
+  },
+  "128": {
+   "kind": "text",
+   "title": "Unit 8. Kids Online: Chat with Rosie",
+   "points": [
+    "Розі з Марокко обирає країну для відпочинку.",
+    "Тарас радить Розі поїхати в Україну.",
+    "Клімат України — континентальний.",
+    "На півдні України є Чорне море, на заході — Карпати."
+   ],
+   "terms": [
+    {
+     "term": "advice",
+     "def": "порада"
+    },
+    {
+     "term": "suggestion",
+     "def": "пропозиція"
+    }
+   ]
+  },
+  "129": {
+   "kind": "text",
+   "title": "Unit 8. Kids Online: Getting Ready for a Trip",
+   "points": [
+    "Перед подорожжю отримують візу й купують квитки.",
+    "Номер у готелі бронюють заздалегідь.",
+    "Улітку в Україну беруть футболки, шорти, сонцезахисний крем."
+   ],
+   "terms": [
+    {
+     "term": "to pack",
+     "def": "пакувати"
+    },
+    {
+     "term": "reception desk",
+     "def": "стійка реєстрації в готелі"
+    },
+    {
+     "term": "excursion",
+     "def": "екскурсія"
+    }
+   ]
+  },
+  "130": {
+   "kind": "exercises",
+   "title": "Unit 8. Vocabulary: Travelling",
+   "points": [],
+   "terms": [
+    {
+     "term": "luggage",
+     "def": "багаж"
+    },
+    {
+     "term": "travel insurance",
+     "def": "туристичне страхування"
+    },
+    {
+     "term": "to hire a car",
+     "def": "винаймати автомобіль"
+    },
+    {
+     "term": "flight",
+     "def": "авіарейс, переліт"
+    },
+    {
+     "term": "suitcase",
+     "def": "валіза"
+    }
+   ]
+  },
+  "131": {
+   "kind": "text",
+   "title": "Unit 8. Reading: Terrific Trips. Emma and Lee",
+   "points": [
+    "Емма з родиною їде до Іспанії.",
+    "Столиця Іспанії — Мадрид.",
+    "Емма хоче побачити парк Буен-Ретіро.",
+    "Лі з мамою їде до Австрії.",
+    "Моцарт народився в Зальцбурзі."
+   ]
+  },
+  "132": {
+   "kind": "text",
+   "title": "Unit 8. Reading: Terrific Trips. Tara and Eve",
+   "points": [
+    "Тара летить на Кубу до родичів.",
+    "Куба — найбільший острів Карибського моря.",
+    "Столиця Куби — Гавана.",
+    "Ів із батьками їде автобусом до Ірландії.",
+    "Ів мріє побачити Наукову галерею в Дубліні."
+   ]
+  },
+  "133": {
+   "kind": "exercises",
+   "title": "Unit 8. Reading: Terrific Trips",
+   "points": [],
+   "terms": [
+    {
+     "term": "birthplace",
+     "def": "місце народження"
+    },
+    {
+     "term": "composer",
+     "def": "композитор"
+    },
+    {
+     "term": "terrific",
+     "def": "чудовий"
+    },
+    {
+     "term": "to get lost",
+     "def": "заблукати"
+    }
+   ]
+  },
+  "134": {
+   "kind": "exercises",
+   "title": "Unit 8. Grammar: Mixed Tenses",
+   "points": [
+    "Слово yet вказує на Present Perfect.",
+    "Вираз at the moment вказує на Present Continuous."
+   ]
+  },
+  "135": {
+   "kind": "text",
+   "title": "Unit 8. Listening: At the Airport",
+   "points": [
+    "Can вживають для звичайних прохань.",
+    "Could звучить ввічливіше та офіційніше."
+   ],
+   "terms": [
+    {
+     "term": "boarding pass",
+     "def": "посадковий талон"
+    },
+    {
+     "term": "departure",
+     "def": "виліт, відправлення"
+    },
+    {
+     "term": "to delay",
+     "def": "затримувати"
+    },
+    {
+     "term": "to cancel",
+     "def": "скасовувати"
+    }
+   ]
+  },
+  "136": {
+   "kind": "exercises",
+   "title": "Unit 8. Vocabulary: On Board",
+   "points": [],
+   "terms": [
+    {
+     "term": "to get on a plane",
+     "def": "сідати в літак"
+    },
+    {
+     "term": "to get off a plane",
+     "def": "виходити з літака"
+    },
+    {
+     "term": "to fasten your seat belt",
+     "def": "пристебнути пасок безпеки"
+    }
+   ]
+  },
+  "137": {
+   "kind": "exercises",
+   "title": "Unit 8. Vocabulary: On Board",
+   "points": [],
+   "terms": [
+    {
+     "term": "to take off",
+     "def": "злітати"
+    },
+    {
+     "term": "to check in your luggage",
+     "def": "здавати багаж"
+    },
+    {
+     "term": "baggage reclaim",
+     "def": "видача багажу"
+    }
+   ]
+  },
+  "138": {
+   "kind": "text",
+   "title": "Unit 8. Speaking: Check-in",
+   "points": [
+    "Пасажир реєструє одну сумку.",
+    "Найбільша дозволена вага багажу — 23 кг.",
+    "Доплата за зайву вагу становить 50 доларів.",
+    "Пасажир виймає із сумки бутерброди й воду."
+   ]
+  },
+  "139": {
+   "kind": "text",
+   "title": "Unit 8. Writing: Plans for Summer",
+   "points": [
+    "Джек із батьками летить до Італії в липні.",
+    "Родина Джека зупиниться в Позітано біля моря.",
+    "До пляжу Джек ітиме 10 хвилин.",
+    "Батьки Джека люблять історію, тому відвідають Рим."
+   ],
+   "terms": [
+    {
+     "term": "to look forward to",
+     "def": "чекати з нетерпінням"
+    }
+   ]
+  },
+  "140": {
+   "kind": "exercises",
+   "title": "Unit 8. Look Back",
+   "points": [],
+   "terms": [
+    {
+     "term": "wellies",
+     "def": "гумові чоботи"
+    },
+    {
+     "term": "to set off",
+     "def": "вирушати"
+    }
+   ]
+  },
+  "141": {
+   "kind": "exercises",
+   "title": "Unit 8. Look Back: Label the Pictures",
+   "points": [
+    "The plane lands означає «літак приземляється»."
+   ]
+  },
+  "142": {
+   "kind": "exercises",
+   "title": "Unit 8. Look Back: Tenses",
+   "points": [
+    "Present Simple вживають і для розкладу: Our train leaves in ten minutes."
+   ]
+  },
+  "143": {
+   "kind": "exercises",
+   "title": "Unit 8. Look Back. Project: A Country",
+   "points": [
+    "У презентації про країну описують клімат і цікаві місця."
+   ]
+  },
+  "144": {
+   "kind": "exercises",
+   "title": "Unit 8. Self-Check",
+   "points": [
+    "У розділі навчилися розмовляти в аеропорту."
+   ]
+  },
+  "145": {
+   "kind": "index",
+   "title": "Vocabulary: A–B",
+   "points": [
+    "Словник подає слово, вимову, переклад."
+   ]
+  },
+  "146": {
+   "kind": "index",
+   "title": "Vocabulary: B–C",
+   "points": [
+    "На сторінці є слова bike rack, birthplace, boarding pass."
+   ]
+  },
+  "147": {
+   "kind": "index",
+   "title": "Vocabulary: C",
+   "points": [
+    "На сторінці є слова childhood, choir, chopsticks."
+   ]
+  },
+  "148": {
+   "kind": "index",
+   "title": "Vocabulary: D–E",
+   "points": [
+    "На сторінці є слова delay, discount, discovery."
+   ]
+  },
+  "149": {
+   "kind": "index",
+   "title": "Vocabulary: F–G",
+   "points": [
+    "На сторінці є слова fitting room, fork, friendship."
+   ]
+  },
+  "150": {
+   "kind": "index",
+   "title": "Vocabulary: G–I",
+   "points": [
+    "На сторінці є слова habit, headmaster, home-made."
+   ]
+  },
+  "151": {
+   "kind": "index",
+   "title": "Vocabulary: I–M",
+   "points": [
+    "На сторінці є слова jealous, kettle, landmark."
+   ]
+  },
+  "152": {
+   "kind": "index",
+   "title": "Vocabulary: M–O",
+   "points": [
+    "Ms вживають, коли сімейний стан жінки невідомий."
+   ]
+  },
+  "153": {
+   "kind": "index",
+   "title": "Vocabulary: O–P",
+   "points": [
+    "На сторінці є слова passenger, passport control, peel."
+   ]
+  },
+  "154": {
+   "kind": "index",
+   "title": "Vocabulary: P–S",
+   "points": [
+    "На сторінці є слова punish, receipt, recipe."
+   ]
+  },
+  "155": {
+   "kind": "index",
+   "title": "Vocabulary: S",
+   "points": [
+    "На сторінці є слова skill, skyscraper, support."
+   ]
+  },
+  "156": {
+   "kind": "index",
+   "title": "Vocabulary: S–T",
+   "points": [
+    "На сторінці є слова suitcase, take off, ticket."
+   ]
+  },
+  "157": {
+   "kind": "index",
+   "title": "Vocabulary: T–Y",
+   "points": [
+    "На сторінці є слова uniform, vegetarian, viewer."
+   ]
+  },
+  "158": {
+   "kind": "index",
+   "title": "Irregular Verbs: be – keep",
+   "points": [
+    "Дієслово cut має однакові всі три форми."
+   ]
+  },
+  "159": {
+   "kind": "index",
+   "title": "Irregular Verbs: lead – write",
+   "points": [
+    "Дієслово put має однакові всі три форми."
+   ]
+  },
+  "160": {
+   "kind": "empty",
+   "title": "Вихідні дані",
+   "points": [
+    "На сторінці подано відомості про видання підручника."
+   ]
+  }
+ }
+}
